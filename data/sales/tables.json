@@ -1,0 +1,194 @@
+    {
+        "db_id": "sales",
+        "table_names_original": [
+            "Customers",
+            "Employees",
+            "Products",
+            "Sales"
+        ],
+        "table_names": [
+            "Customers",
+            "Employees",
+            "Products",
+            "Sales"
+        ],
+        "column_names_original": [
+            [
+                -1,
+                "*"
+            ],
+            [
+                0,
+                "CustomerID"
+            ],
+            [
+                0,
+                "FirstName"
+            ],
+            [
+                0,
+                "MiddleInitial"
+            ],
+            [
+                0,
+                "LastName"
+            ],
+            [
+                1,
+                "EmployeeID"
+            ],
+            [
+                1,
+                "FirstName"
+            ],
+            [
+                1,
+                "MiddleInitial"
+            ],
+            [
+                1,
+                "LastName"
+            ],
+            [
+                2,
+                "ProductID"
+            ],
+            [
+                2,
+                "Name"
+            ],
+            [
+                2,
+                "Price"
+            ],
+            [
+                3,
+                "SalesID"
+            ],
+            [
+                3,
+                "SalesPersonID"
+            ],
+            [
+                3,
+                "CustomerID"
+            ],
+            [
+                3,
+                "ProductID"
+            ],
+            [
+                3,
+                "Quantity"
+            ]
+        ],
+        "column_names": [
+            [
+                -1,
+                "*"
+            ],
+            [
+                0,
+                "Customer ID"
+            ],
+            [
+                0,
+                "First Name"
+            ],
+            [
+                0,
+                "Middle Initial"
+            ],
+            [
+                0,
+                "Last Name"
+            ],
+            [
+                1,
+                "Employee ID"
+            ],
+            [
+                1,
+                "First Name"
+            ],
+            [
+                1,
+                "Middle Initial"
+            ],
+            [
+                1,
+                "Last Name"
+            ],
+            [
+                2,
+                "Product ID"
+            ],
+            [
+                2,
+                "Name"
+            ],
+            [
+                2,
+                "Price"
+            ],
+            [
+                3,
+                "Sales ID"
+            ],
+            [
+                3,
+                "SalesPerson ID"
+            ],
+            [
+                3,
+                "Customer ID"
+            ],
+            [
+                3,
+                "Product ID"
+            ],
+            [
+                3,
+                "Quantity"
+            ]
+        ],
+        "column_types": [
+            "text",
+            "integer",
+            "text",
+            "text",
+            "text",
+            "integer",
+            "text",
+            "text",
+            "text",
+            "integer",
+            "text",
+            "real",
+            "integer",
+            "integer",
+            "integer",
+            "integer",
+            "integer"
+        ],
+        "primary_keys": [
+            1,
+            5,
+            9,
+            12
+        ],
+        "foreign_keys": [
+            [
+                15,
+                9
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                13,
+                5
+            ]
+        ]
+    }

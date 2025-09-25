@@ -1,0 +1,122 @@
+{
+    "db_id": "titanic",
+    "tables_names_original": [
+        "titanic"
+    ],
+    "tables_names": [
+        "titanic"    
+    ],
+    "column_names_original": [
+        [
+            -1, 
+            "*" 
+        ], 
+        [
+            0,
+            "PassengerId"
+        ],
+        [
+            0,
+            "Survived"
+        ],
+        [
+            0,
+            "Pclass"
+        ],  
+        [   
+            0,
+            "Name"
+        ], 
+        [
+            0,
+            "Sex"
+        ],
+        [
+            0,
+            "Age"
+        ],
+        [
+            0,
+            "Sibsp"
+        ],
+        [
+            0,
+            "Parch"
+        ],
+        [
+            0,
+            "Ticket"
+        ],
+        [
+            0,
+            "Fare"
+        ],
+        [
+            0,
+            "Cabin"
+        ],
+        [
+            0,
+            "Embarked"
+        ]
+    ],
+    "column_names": [
+        [
+            -1, 
+            "*" 
+        ], 
+        [
+            0,
+            "Passenger ID"
+        ],
+        [
+            0,
+            "Survived"
+        ],
+        [
+            0,
+            "Passenger Class"
+        ],  
+        [   
+            0,
+            "Name"
+        ], 
+        [
+            0,
+            "Sex"
+        ],
+        [
+            0,
+            "Age"
+        ],
+        [
+            0,
+            "Number of siblings / spouses aboard"
+        ],
+        [
+            0,
+            "Number of parents / children aboard"
+        ],
+        [
+            0,
+            "Ticket"
+        ],
+        [
+            0,
+            "Fare"
+        ],
+        [
+            0,
+            "Cabin"
+        ],
+        [
+            0,
+            "Embarked"
+        ]
+    ],
+    "primary_keys": [
+    ],
+    "foreign_keys":[
+
+    ]
+}

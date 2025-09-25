@@ -1,0 +1,26 @@
+[
+    {
+        "db_id": "titanic",
+        "question": "How many passengers are there in each class?",
+        "evidence": "",
+        "SQL": "SELECT Pclass, COUNT(*) FROM titanic group by Pclass"
+    },
+    {
+        "db_id": "titanic",
+        "question": "Survival Rate by Passenger Class",
+        "evidence": "",
+        "SQL": "select Pclass, AVG(survived) as survival_rate from titanic group by Pclass"
+    },
+    {
+        "db_id": "titanic",
+        "question": "Survival Rate by sex",
+        "evidence": "",
+        "SQL": "SELECT sex, AVG(survived) as survival_rate FROM titanic group by Sex"
+    },
+    {
+        "db_id": "titanic",
+        "question": "Survival Rate by gender",
+        "evidence": "",
+        "SQL": "SELECT sex, AVG(survived) as survival_rate FROM titanic group by Sex"
+    }
+]
